@@ -63,5 +63,3 @@ pip install -r requirements.txt
 python can_bus/boom_can.py
 python -m pytest
 ```
-
-Built in December 2026 with the help of an AI assistant.
