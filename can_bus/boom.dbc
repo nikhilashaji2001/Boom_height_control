@@ -1,0 +1,16 @@
+VERSION ""
+
+NS_ :
+
+BS_:
+
+BU_: Sensor Controller Cylinder
+
+BO_ 288 BoomHeight: 3 Sensor
+ SG_ HeightError : 0|16@1- (0.001,0) [-2|2] "m" Controller
+ SG_ Counter : 16|8@1+ (1,0) [0|255] "" Controller
+
+BO_ 289 BoomCommand: 3 Controller
+ SG_ Speed : 0|16@1- (0.001,0) [-1|1] "m/s" Cylinder
+ SG_ Counter : 16|8@1+ (1,0) [0|255] "" Cylinder
+
